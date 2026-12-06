@@ -1,0 +1,20 @@
+{
+  "name": "bittensor_drand",
+  "package": "bittensor-drand",
+  "version": "1.0.0",
+  "title": "مكتبة bittensor_drand — مكتبة bittensor_drand للغة APL للغة APL",
+  "description": "مكتبة bittensor_drand للغة APL. كلمات عربية للغة APL تلف حزمة bittensor_drand.",
+  "entry": "bittensor_drand_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bittensor-drand"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bittensor_drand"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bittensor_drand"
+}
